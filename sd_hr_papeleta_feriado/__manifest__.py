@@ -58,7 +58,7 @@
     """,
     "author": "SimpleDigital.cl",
     "website": "https://simpledigital.cl",
-    "license": "LGPL-3",
+    "license": "OPL-1",
     "depends": [
         "hr_holidays",
     ],

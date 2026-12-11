@@ -13,7 +13,7 @@ de firma digital, no envía nada por correo y no espera a nadie.
 | Módulo | `sd_hr_papeleta_feriado` |
 | Versión | `18.0.1.3.0` |
 | Depende de | `hr_holidays` |
-| Licencia | LGPL-3 |
+| Licencia | OPL-1 (propietaria) |
 
 ---
 
